@@ -17,7 +17,7 @@ Un juego de plataformas 2D desarrollado en Unity donde el jugador debe recolecta
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/Plataforma-8.git
+   git clone https://github.com/ricknes100/INF761-3PARCIAL-YUCRA
    ```
 3. Abre **Unity Hub** → clic en **Open** → selecciona la carpeta del proyecto
 4. Espera a que Unity importe todos los assets
